@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>My Dark Cute Site</title>
+<style>
+body {
+  background-color: #0f0f1a;
+  color: #fff;
+  text-align: center;
+}
+
+h1 {
+  color: #ff77aa;
+  text-shadow: 0 0 10px #ff77aa;
+}
+
+.card {
+  background: #1a1a2e;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+  <h1>Welcome...</h1>
+
+  <div class="card">
+    <h2>About Me</h2>
+    <p>ここに活動内容を書く</p>
+  </div>
+
+</body>
+</html>
